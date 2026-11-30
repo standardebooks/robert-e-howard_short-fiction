@@ -241,7 +241,8 @@
 		<meta property="file-as" refines="#transcriber-5">Scott, Richard</meta>
 		<meta property="role" refines="#transcriber-5" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-6">Colin Choat</dc:contributor>
-		<meta property="file-as" refines="#transcriber-6">Choat, Colin</meta>
+		<meta property="file-as" refines="#transcriber-6">Choat, Colinin</meta>
+		<meta property="schema:alternateName" refines="#transcriber-6">Col Choat</meta>
 		<meta property="role" refines="#transcriber-6" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-7">Roy Glashan</dc:contributor>
 		<meta property="file-as" refines="#transcriber-7">Glashan, Roy</meta>
